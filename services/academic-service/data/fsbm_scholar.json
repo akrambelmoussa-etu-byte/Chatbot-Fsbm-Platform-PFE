@@ -1,0 +1,852 @@
+{
+ "_meta": {
+  "description": "Base academique REELLE de la FSBM (Google Scholar + OpenAlex).",
+  "sources": [
+   "Google Scholar (profils publics)",
+   "OpenAlex API"
+  ],
+  "consulte": "2026-06-10",
+  "note": "Donnees publiques verifiables. Aucune metrique fabriquee ; les profils non identifies sont sans metriques. Les emails ne sont pas fabriques (domaine seul).",
+  "stats": {
+   "nb_professeurs_base": 8,
+   "nb_avec_metriques": 7,
+   "nb_publications": 50,
+   "citations_totales": 11583,
+   "consulte": "2026-06-10"
+  }
+ },
+ "professors": [
+  {
+   "id": 1,
+   "nom": "Pr. El Habib Benlahmar",
+   "first": "El Habib",
+   "last": "Benlahmar",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PES",
+   "specialite": "TALN, web semantique et apprentissage automatique",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "univh2c.ma",
+   "scholar_url": "https://scholar.google.com/citations?user=upOdTrEAAAAJ&hl=fr",
+   "openalex_id": "A5023525580",
+   "citations": 2791,
+   "h_index": 24,
+   "i10_index": 61,
+   "source_metrics": "Google Scholar",
+   "domaines": [
+    "NLP/TALN",
+    "Web semantique",
+    "Apprentissage automatique",
+    "Apprentissage profond",
+    "Moteurs de recherche",
+    "Intelligence artificielle",
+    "Chatbots"
+   ],
+   "role": "Encadrant de ce projet de fin d'etudes",
+   "publications": [
+    {
+     "titre": "Machine learning algorithms for breast cancer prediction and diagnosis",
+     "annee": 2021,
+     "venue": "Procedia Computer Science",
+     "citations": 495,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. Sanaa El Filali",
+       "scholar_url": "https://scholar.google.com/citations?user=peesMqoAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "A review paper on artificial intelligence at the service of human resources management",
+     "annee": 2020,
+     "venue": "Indonesian J. of Electrical Eng. and Computer Science",
+     "citations": 196,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Topic modeling coherence: a comparative study between LDA and NMF models using COVID-19 corpus",
+     "annee": 2020,
+     "venue": "International Journal of Advanced Trends in Computer Science",
+     "citations": 109,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "A system for educational and vocational guidance in Morocco: Chatbot E-Orientation",
+     "annee": 2020,
+     "venue": "Procedia Computer Science",
+     "citations": 105,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. Omar Zahour",
+       "scholar_url": "https://scholar.google.com/citations?user=wUlKz4UAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Cross-platform mobile development approaches",
+     "annee": 2014,
+     "venue": "IEEE Int. Colloquium on Information Science and Technology",
+     "citations": 85,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Emotions recognition as innovative tool for improving students' performance and learning approaches",
+     "annee": 2020,
+     "venue": "Procedia Computer Science",
+     "citations": 68,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. Sanaa El Filali",
+       "scholar_url": "https://scholar.google.com/citations?user=peesMqoAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Optimal control of an SIR model with delay in state and control variables",
+     "annee": 2013,
+     "venue": "International Scholarly Research Notices",
+     "citations": 63,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Breast cancer prediction and diagnosis through a new approach based on majority voting ensemble classifier",
+     "annee": 2021,
+     "venue": "Procedia Computer Science",
+     "citations": 59,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. Sanaa El Filali",
+       "scholar_url": "https://scholar.google.com/citations?user=peesMqoAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Perception layer security in the internet of things",
+     "annee": 2020,
+     "venue": "Procedia Computer Science",
+     "citations": 51,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. Sanaa El Filali",
+       "scholar_url": "https://scholar.google.com/citations?user=peesMqoAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Load balancing in cloud computing using meta-heuristic algorithm",
+     "annee": 2018,
+     "venue": "Journal of Information Processing Systems",
+     "citations": 44,
+     "co_auteurs_fsbm": []
+    }
+   ],
+   "co_auteurs": [
+    "Sanaa El Filali",
+    "Omar Zahour",
+    "Kamal El Guemmat",
+    "Mohamed Talea",
+    "Ahmed Zellou",
+    "Hicham Toumi",
+    "Fatima Zahra Fagroud",
+    "Oumaima Hourrane",
+    "Lahbib Ajallouda"
+   ],
+   "publications_communes": {
+    "Pr. Sanaa El Filali": [
+     "Machine learning algorithms for breast cancer prediction and diagnosis",
+     "Emotions recognition as innovative tool for improving students' performance and learning approaches",
+     "Breast cancer prediction and diagnosis through a new approach based on majority voting ensemble classifier",
+     "Perception layer security in the internet of things"
+    ],
+    "Pr. Omar Zahour": [
+     "A system for educational and vocational guidance in Morocco: Chatbot E-Orientation"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "nom": "Pr. Mohamed Talea",
+   "first": "Mohamed",
+   "last": "Talea",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PES",
+   "specialite": "Theorie des graphes, systemes intelligents et reseaux",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "univh2c.ma",
+   "scholar_url": "https://scholar.google.com/citations?user=3ztbunUAAAAJ&hl=fr",
+   "openalex_id": null,
+   "citations": 6794,
+   "h_index": 39,
+   "i10_index": 122,
+   "source_metrics": "Google Scholar",
+   "domaines": [
+    "Theorie des graphes",
+    "Graphes neutrosophiques",
+    "Systemes intelligents",
+    "Reseaux",
+    "Internet des objets (IoT)",
+    "Gestion du trafic urbain"
+   ],
+   "role": "Professeur de l'enseignement superieur",
+   "publications": [
+    {
+     "titre": "Single valued neutrosophic graphs",
+     "annee": 2016,
+     "venue": "Journal of New Theory",
+     "citations": 726,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Single valued neutrosophic graphs: degree, order and size",
+     "annee": 2016,
+     "venue": "IEEE Int. Conference on Fuzzy Systems",
+     "citations": 381,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Interval valued neutrosophic graphs",
+     "annee": 2016,
+     "venue": "Critical Review / Infinite Study",
+     "citations": 290,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Applying Dijkstra algorithm for solving neutrosophic shortest path problem",
+     "annee": 2016,
+     "venue": "Int. Conf. on Advanced Mechatronic Systems",
+     "citations": 249,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "An introduction to bipolar single valued neutrosophic graph theory",
+     "annee": 2016,
+     "venue": "Applied Mechanics and Materials",
+     "citations": 207,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Isolated single valued neutrosophic graphs",
+     "annee": 2016,
+     "venue": "Neutrosophic Sets and Systems",
+     "citations": 159,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Fusion of engineering insights and emerging trends: intelligent urban traffic management system",
+     "annee": 2022,
+     "venue": "Information Fusion",
+     "citations": 155,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Overview of road traffic management solutions based on IoT and AI",
+     "annee": 2022,
+     "venue": "Procedia Computer Science",
+     "citations": 149,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Decision-making method based on the interval valued neutrosophic graph",
+     "annee": 2016,
+     "venue": "Future Technologies Conference",
+     "citations": 144,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Barriers to information technology adoption within small and medium enterprises: a systematic literature review",
+     "annee": 2020,
+     "venue": "Int. Journal of Innovation and Technology Management",
+     "citations": 138,
+     "co_auteurs_fsbm": []
+    }
+   ],
+   "co_auteurs": [
+    "Said Broumi",
+    "Assia Bakali",
+    "Florentin Smarandache",
+    "Asmaa Ait Ouallane",
+    "Ayoub Bahnasse",
+    "Mortada Chouki",
+    "El Habib Benlahmar",
+    "Kamal El Guemmat"
+   ],
+   "publications_communes": {}
+  },
+  {
+   "id": 3,
+   "nom": "Pr. Sanaa El Filali",
+   "first": "Sanaa",
+   "last": "El Filali",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PES",
+   "specialite": "Internet des objets, intelligence artificielle et apprentissage automatique",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "univh2c.ma",
+   "scholar_url": "https://scholar.google.com/citations?user=peesMqoAAAAJ&hl=fr",
+   "openalex_id": null,
+   "citations": 1170,
+   "h_index": 13,
+   "i10_index": 14,
+   "source_metrics": "Google Scholar",
+   "domaines": [
+    "Internet des objets (IoT)",
+    "Intelligence artificielle",
+    "Apprentissage automatique",
+    "NLP/TALN",
+    "Sante numerique"
+   ],
+   "role": "Professeure d'informatique",
+   "publications": [
+    {
+     "titre": "Machine learning algorithms for breast cancer prediction and diagnosis",
+     "annee": 2021,
+     "venue": "Procedia Computer Science",
+     "citations": 495,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. El Habib Benlahmar",
+       "scholar_url": "https://scholar.google.com/citations?user=upOdTrEAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Smart irrigation system based on IoT and machine learning",
+     "annee": 2022,
+     "venue": "Energy Reports",
+     "citations": 189,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Emotions recognition as innovative tool for improving students' performance and learning approaches",
+     "annee": 2020,
+     "venue": "Procedia Computer Science",
+     "citations": 68,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. El Habib Benlahmar",
+       "scholar_url": "https://scholar.google.com/citations?user=upOdTrEAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Breast cancer prediction and diagnosis through a new approach based on majority voting ensemble classifier",
+     "annee": 2021,
+     "venue": "Procedia Computer Science",
+     "citations": 59,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. El Habib Benlahmar",
+       "scholar_url": "https://scholar.google.com/citations?user=upOdTrEAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Perception layer security in the internet of things",
+     "annee": 2020,
+     "venue": "Procedia Computer Science",
+     "citations": 51,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. El Habib Benlahmar",
+       "scholar_url": "https://scholar.google.com/citations?user=upOdTrEAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Machine learning applications in supply chain management: deep learning model using optimized LSTM network for demand forecasting",
+     "annee": 2022,
+     "venue": "Int. Journal of Intelligent Engineering & Systems",
+     "citations": 41,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Implementation of smart irrigation using IoT and artificial intelligence",
+     "annee": 2023,
+     "venue": "Mathematical Modeling and Computing",
+     "citations": 31,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Impact of IoT devices in e-health: review on IoT in the COVID-19 context",
+     "annee": 2021,
+     "venue": "Procedia Computer Science",
+     "citations": 31,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Overcome medical image data scarcity by data augmentation techniques: a review",
+     "annee": 2022,
+     "venue": "Int. Conference on Microelectronics (ICM)",
+     "citations": 24,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "IoT search engines: exploratory data analysis",
+     "annee": 2020,
+     "venue": "Procedia Computer Science",
+     "citations": 23,
+     "co_auteurs_fsbm": []
+    }
+   ],
+   "co_auteurs": [
+    "El Habib Benlahmar",
+    "Omar Zahour",
+    "Kamal El Guemmat",
+    "Mohamed Amine Naji",
+    "Khaoula Aarika",
+    "Mohamed Tabaa",
+    "Cherkaoui Leghris",
+    "Sara Ouahabi",
+    "Khadija Achtaich",
+    "Mohamed Azouazi",
+    "Ahmed Zellou"
+   ],
+   "publications_communes": {
+    "Pr. El Habib Benlahmar": [
+     "Machine learning algorithms for breast cancer prediction and diagnosis",
+     "Emotions recognition as innovative tool for improving students' performance and learning approaches",
+     "Breast cancer prediction and diagnosis through a new approach based on majority voting ensemble classifier",
+     "Perception layer security in the internet of things"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "nom": "Pr. Kamal El Guemmat",
+   "first": "Kamal",
+   "last": "El Guemmat",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PH",
+   "specialite": "Science des donnees, e-learning et big data",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "univh2c.ma",
+   "scholar_url": "https://scholar.google.com/citations?user=JtS68twAAAAJ&hl=fr",
+   "openalex_id": null,
+   "citations": 402,
+   "h_index": 13,
+   "i10_index": 15,
+   "source_metrics": "Google Scholar",
+   "domaines": [
+    "Science des donnees",
+    "E-learning",
+    "Big data",
+    "Apprentissage automatique",
+    "Reseaux",
+    "Moteurs de recherche",
+    "Chatbots"
+   ],
+   "role": "Chercheur",
+   "publications": [
+    {
+     "titre": "Towards efficient irrigation management at field scale using new technologies",
+     "annee": 2024,
+     "venue": "Agricultural Water Management",
+     "citations": 40,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Survey on the use of mobile learning based on mobile cloud computing",
+     "annee": 2016,
+     "venue": "Int. J. of Interactive Mobile Technologies",
+     "citations": 35,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Towards developing a pocket therapist: an intelligent adaptive psychological support chatbot",
+     "annee": 2021,
+     "venue": "Indonesian J. of Electrical Eng. and Computer Science",
+     "citations": 34,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "A design of a multi-agent recommendation system using ontologies and rule-based reasoning",
+     "annee": 2022,
+     "venue": "Int. Journal of Electrical & Computer Engineering",
+     "citations": 22,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "A survey on routing protocols for vehicular ad-hoc networks",
+     "annee": 2016,
+     "venue": "Indian Journal of Science and Technology",
+     "citations": 20,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "A survey of distance learning in Morocco during COVID-19",
+     "annee": 2021,
+     "venue": "Indonesian J. of Electrical Eng. and Computer Science",
+     "citations": 19,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Digital transformation in higher education: obstacle assessment and development of strategies",
+     "annee": 2025,
+     "venue": "Engineering, Technology & Applied Science Research",
+     "citations": 17,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Predictive maintenance approaches: a systematic literature review",
+     "annee": 2025,
+     "venue": "Journal of Industrial Engineering and Management",
+     "citations": 15,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "IoT intrusion detection: a review of ML and DL-based approaches",
+     "annee": 2024,
+     "venue": "Conference proceedings",
+     "citations": 15,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Clustering in vehicular ad-hoc network using artificial neural network",
+     "annee": 2016,
+     "venue": "Int. Review on Computers & Software",
+     "citations": 15,
+     "co_auteurs_fsbm": []
+    }
+   ],
+   "co_auteurs": [
+    "El Habib Benlahmar",
+    "Mohamed Talea",
+    "Sanaa El Filali",
+    "Sara Ouahabi",
+    "Mohamed Azouazi",
+    "Mohamed Qbadou",
+    "Khalifa Mansouri",
+    "Hicham Toumi",
+    "Zakaria Rimale",
+    "Abderrahim Tragha"
+   ],
+   "publications_communes": {}
+  },
+  {
+   "id": 5,
+   "nom": "Pr. Omar Zahour",
+   "first": "Omar",
+   "last": "Zahour",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PH",
+   "specialite": "Chatbots, orientation educative et TALN (BERT)",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "etu.univh2c.ma",
+   "scholar_url": "https://scholar.google.com/citations?user=wUlKz4UAAAAJ&hl=fr",
+   "openalex_id": "A5135956233",
+   "citations": 182,
+   "h_index": 5,
+   "i10_index": 4,
+   "source_metrics": "Google Scholar",
+   "domaines": [
+    "Chatbots",
+    "NLP/TALN",
+    "BERT",
+    "Orientation educative",
+    "Apprentissage automatique",
+    "Intelligence artificielle"
+   ],
+   "role": "Chercheur (chatbots educatifs)",
+   "publications": [
+    {
+     "titre": "A system for educational and vocational guidance in Morocco: Chatbot E-Orientation",
+     "annee": 2020,
+     "venue": "Procedia Computer Science",
+     "citations": 105,
+     "co_auteurs_fsbm": [
+      {
+       "nom": "Pr. El Habib Benlahmar",
+       "scholar_url": "https://scholar.google.com/citations?user=upOdTrEAAAAJ&hl=fr"
+      }
+     ]
+    },
+    {
+     "titre": "Towards a chatbot for educational and vocational guidance in Morocco",
+     "annee": 2020,
+     "venue": "Int. Journal of Advanced Trends in Computer Science",
+     "citations": 30,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "A comparative study of machine learning methods for automatic classification",
+     "annee": 2020,
+     "venue": "Int. Association of Online Engineering",
+     "citations": 14,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Automatic classification of academic and vocational guidance questions",
+     "annee": 2019,
+     "venue": "Int. Journal of Advanced Computer Science and Applications (IJACSA)",
+     "citations": 11,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Towards a system for predicting the category of educational questions using BERT",
+     "annee": 2020,
+     "venue": "IJATCSE",
+     "citations": 5,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "E-orientation: vers une modelisation des facteurs d'orientation scolaire",
+     "annee": 2018,
+     "venue": "Conference TIM",
+     "citations": 5,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "E-orientation: between prescription of theories and decision-making",
+     "annee": 2016,
+     "venue": "Conference SITA",
+     "citations": 5,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Context-based word definition classification for Arabic",
+     "annee": 2025,
+     "venue": "Int. Conf. on Innovative Research in Applied Science",
+     "citations": 2,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Intelligent automated resume analysis and ranking system",
+     "annee": 2024,
+     "venue": "Int. Conference on Technology and Innovation Management",
+     "citations": null,
+     "co_auteurs_fsbm": []
+    },
+    {
+     "titre": "Towards a system that predicts the category of educational questions using BERT",
+     "annee": 2024,
+     "venue": "Engineering Applications of Artificial Intelligence",
+     "citations": null,
+     "co_auteurs_fsbm": []
+    }
+   ],
+   "co_auteurs": [
+    "El Habib Benlahmar",
+    "Sanaa El Filali",
+    "Oumaima Hourrane",
+    "Hafsa Ouchra",
+    "Zouheir Banou"
+   ],
+   "publications_communes": {
+    "Pr. El Habib Benlahmar": [
+     "A system for educational and vocational guidance in Morocco: Chatbot E-Orientation"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "nom": "Pr. Sara Ouahabi",
+   "first": "Sara",
+   "last": "Ouahabi",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PH",
+   "specialite": "Cloud computing, securite des reseaux et e-learning",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "univh2c.ma",
+   "scholar_url": null,
+   "openalex_id": "A5031413756",
+   "citations": 149,
+   "h_index": 6,
+   "i10_index": 4,
+   "source_metrics": "OpenAlex",
+   "domaines": [
+    "Cloud computing",
+    "Securite des reseaux",
+    "NLP/TALN",
+    "E-learning",
+    "Analyse de sentiments"
+   ],
+   "role": "Responsable de la filiere Cybersecurite et Administration des Systemes et Reseaux",
+   "publications": [],
+   "co_auteurs": [
+    "Sanaa El Filali",
+    "Kamal El Guemmat",
+    "Mohamed Azouazi"
+   ],
+   "publications_communes": {}
+  },
+  {
+   "id": 7,
+   "nom": "Pr. Khadija Achtaich",
+   "first": "Khadija",
+   "last": "Achtaich",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PH",
+   "specialite": "IoT, e-learning et intelligence artificielle pour l'education",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "univh2c.ma",
+   "scholar_url": null,
+   "openalex_id": "A5039230215",
+   "citations": 95,
+   "h_index": 4,
+   "i10_index": 3,
+   "source_metrics": "OpenAlex",
+   "domaines": [
+    "Internet des objets (IoT)",
+    "E-learning",
+    "Intelligence artificielle",
+    "Systemes tutoriels intelligents",
+    "Gamification"
+   ],
+   "role": "Responsable de la filiere Administration Reseaux et Systemes",
+   "publications": [],
+   "co_auteurs": [
+    "Sanaa El Filali",
+    "El Habib Benlahmar"
+   ],
+   "publications_communes": {}
+  },
+  {
+   "id": 8,
+   "nom": "Pr. Nawal Sael",
+   "first": "Nawal",
+   "last": "Sael",
+   "departement": "Mathematiques et Informatique",
+   "grade": "PH",
+   "specialite": "Developpement informatique et fouille de donnees",
+   "laboratoire": "LTIM — Laboratoire Technologies de l'Information et Modelisation (FSBM)",
+   "email_domaine": "univh2c.ma",
+   "scholar_url": null,
+   "openalex_id": null,
+   "citations": null,
+   "h_index": null,
+   "i10_index": null,
+   "source_metrics": null,
+   "domaines": [
+    "Developpement informatique",
+    "Fouille de donnees"
+   ],
+   "role": "Responsable de la filiere Developpement Informatique (Licence)",
+   "publications": [],
+   "co_auteurs": [],
+   "publications_communes": {}
+  }
+ ],
+ "domain_index": {
+  "intelligence artificielle": [
+   "Pr. El Habib Benlahmar",
+   "Pr. Mohamed Talea",
+   "Pr. Sanaa El Filali",
+   "Pr. Omar Zahour",
+   "Pr. Khadija Achtaich"
+  ],
+  "apprentissage automatique": [
+   "Pr. El Habib Benlahmar",
+   "Pr. Sanaa El Filali",
+   "Pr. Kamal El Guemmat",
+   "Pr. Omar Zahour"
+  ],
+  "apprentissage profond": [
+   "Pr. El Habib Benlahmar"
+  ],
+  "nlp": [
+   "Pr. El Habib Benlahmar",
+   "Pr. Sanaa El Filali",
+   "Pr. Omar Zahour",
+   "Pr. Sara Ouahabi"
+  ],
+  "science des donnees": [
+   "Pr. Kamal El Guemmat",
+   "Pr. Nawal Sael"
+  ],
+  "iot": [
+   "Pr. Mohamed Talea",
+   "Pr. Sanaa El Filali",
+   "Pr. Khadija Achtaich"
+  ],
+  "chatbots": [
+   "Pr. El Habib Benlahmar",
+   "Pr. Kamal El Guemmat",
+   "Pr. Omar Zahour"
+  ],
+  "web semantique": [
+   "Pr. El Habib Benlahmar"
+  ],
+  "securite": [
+   "Pr. Sara Ouahabi"
+  ],
+  "reseaux": [
+   "Pr. Mohamed Talea",
+   "Pr. Kamal El Guemmat",
+   "Pr. Sara Ouahabi"
+  ],
+  "e-learning": [
+   "Pr. Kamal El Guemmat",
+   "Pr. Sara Ouahabi",
+   "Pr. Khadija Achtaich"
+  ],
+  "graphes": [
+   "Pr. Mohamed Talea"
+  ]
+ },
+ "domain_keywords": {
+  "intelligence artificielle": [
+   "intelligence artificielle",
+   " ia ",
+   " ai ",
+   "artificial intelligence"
+  ],
+  "apprentissage automatique": [
+   "apprentissage automatique",
+   "machine learning",
+   "ml "
+  ],
+  "apprentissage profond": [
+   "apprentissage profond",
+   "deep learning"
+  ],
+  "nlp": [
+   "nlp",
+   "taln",
+   "langage",
+   "natural language",
+   "bert"
+  ],
+  "science des donnees": [
+   "science des donnees",
+   "data science",
+   "big data",
+   "donnees"
+  ],
+  "iot": [
+   "iot",
+   "internet des objets",
+   "objets connectes"
+  ],
+  "chatbots": [
+   "chatbot",
+   "chatbots",
+   "agent conversationnel"
+  ],
+  "web semantique": [
+   "web semantique",
+   "semantic web",
+   "ontolog"
+  ],
+  "securite": [
+   "securite",
+   "security",
+   "cyber"
+  ],
+  "reseaux": [
+   "reseau",
+   "reseaux",
+   "network"
+  ],
+  "e-learning": [
+   "e-learning",
+   "elearning",
+   "enseignement a distance",
+   "education"
+  ],
+  "graphes": [
+   "graphe",
+   "graphes",
+   "graph theory",
+   "neutrosophic"
+  ]
+ }
+}
